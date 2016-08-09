@@ -11,7 +11,7 @@ This wiki is being updated for 3.0. If you encounter any problems, please file a
 For differences between v2.x and v3.x, please see [VOLTTRON 2.x to 3.x migration](2.x-to 3.x-Migration)
 ***
 
-VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves.  Please explore our project and if you have any questions please email volttron@pnnl.gov. More information about VOLTTRON can be found at: http://transactionalnetwork.pnnl.gov/
+VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves.  Please explore our project and if you have any questions please email volttron@pnnl.gov. More information about VOLTTRON can be found at: http://volttron.pnnl.gov
 
 The main features of the VOLTTRON platform are:
 
