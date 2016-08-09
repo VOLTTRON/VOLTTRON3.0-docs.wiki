@@ -1,4 +1,8 @@
 # Welcome to the VOLTTRON™ wiki. 
+***
+**Please note:** documentation is transitioning to: http://volttron.readthedocs.io/en/develop/
+
+This wiki should be considered deprecated for all code past the 3.0 release.
 
 ***
 
